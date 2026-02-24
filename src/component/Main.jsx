@@ -3,7 +3,7 @@ export default function Main() {
     const [meme,setMeme] = useState({
         topText:"",
         bottomText:"",
-        imageUrl:"/OIP.webp"
+        imageUrl:"/greef.png"
     })
 
     const [allMemes,setAllMemes]= useState([])
